@@ -19,8 +19,8 @@ products and create staff accounts; staff can view stock and record sold/restock
 
 ## Push to Docker Hub
     docker login
-    docker tag sari-sari-stock YOUR_USERNAME/sari-sari-stock:latest
-    docker push YOUR_USERNAME/sari-sari-stock:latest
+    docker tag sari-sari-stock no0therj/sari-sari-stock:latest
+    docker push no0therj/sari-sari-stock:latest
 
 ## Useful commands (for the demo)
     docker images | docker ps | docker logs sari-sari-stock
